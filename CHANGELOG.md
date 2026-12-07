@@ -1,10 +1,16 @@
 # Changelog
 
-## v0.2 — additive HDR MATH packet
+## v0.3 — additive ACES scalar tone-scale MATH packet
+
+- Add *Exact-real ACES 2 scalar tone scale: domains, inverse admission and luminance normalization* and its exact certificate companion, bounded exact-real source-derived mathematical analysis of the scalar tone scale; no verified release-tag correspondence or whole-transform claim.
+- Extend the root index, scoped license notice and integrity manifest. Preserve all four v0.1 and v0.2 research texts byte-for-byte; no correction to their mathematical findings.
+- Retain prior AI-led scientific review and source/related-work, reproduction and rights limitations. No actual implementation, measurement or qualification claim. Actual v0.3 publication date and tag belong in the authorized release record.
+
+## v0.2 — 2026-12-07 — additive HDR MATH packet
 
 - Add *Exact-real HDR transfer functions: invertibility and domain consistency of PQ and HLG* and its exact certificate companion, bounded MATH results under declared exact-real premises.
 - Extend the root research index, scoped license notice for use upon authorized release and integrity manifest. Preserve the two v0.1 sRGB research files byte-for-byte. No scientific correction to v0.1.
-- Maintain AI-led research/review disclosure, exact reproduction and source/rights limitations. No actual implementation, measurement or qualification claim; actual release date and tag are recorded in the authorized release record.
+- Maintain AI-led research/review disclosure, exact reproduction and source/rights limitations. No actual implementation, measurement or qualification claim; actual release date and tag are recorded in the [authorized v0.2 release record](https://github.com/is4mu/color-processing-research/releases/tag/v0.2).
 
 ## v0.1 — 2026-12-07
 
