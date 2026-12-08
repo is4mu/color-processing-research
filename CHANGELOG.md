@@ -1,10 +1,16 @@
 # Changelog
 
-## v0.7 — proposed additive luminance-dependent RGB power scaling MATH packet
+## v0.8 — proposed additive linear conversion / RGB power-scaling order MATH packet
+
+- Add *Exact-real linear conversion and luminance-dependent RGB power scaling: operation order, admission and covector transport* and its exact derivations companion. Preserve the exhaustive signed-domain classification, source and destination restrictions, positive-base exact factors, equality on common admission versus equal partial functions, span-relative equivalence, unique covector transport and conditional neutral-axis results.
+- Retain all 46 accepted dispositions, 13 LIMIT markers, six symbolic counterexamples and ordinary positive controls; no new accepted propositions. Preserve all fourteen v0.1–v0.7 research files byte-identically. Update only the four root files and add two research texts; no correction to earlier mathematics.
+- Bounded abstract MATH reconfirmation only, distinct from v0.7 inversion and boundary analysis. No novelty, actual OOTF, normative, physical, optimizer, finite-precision, actual implementation, measurement, performance or qualification assertion. No new source acquisition. Exact export review, rights confirmation and separate release approval pending. Actual v0.8 date and tag belong only in the separately authorized release record.
+
+## v0.7 — 2026-12-08 — additive luminance-dependent RGB power scaling MATH packet
 
 - Add *Exact-real luminance-dependent RGB power scaling: domain, inversion and signed boundary limits* and its exact symbolic derivations companion. Preserve exact raw images, both reciprocal-exponent compositions, rays/ratios with admitted denominators, cone-relative black, all signed boundary regimes, arbitrary-rate origin conditions, finite cluster set, and algebraic/topological inverse distinction.
 - Retain all 42 accepted dispositions, 13 LIMIT markers and three mathematical counterexamples, ordinary correct cases, explicit absent versus assigned values and review/correction limits. Preserve all twelve v0.1–v0.6 research files byte-identically. Update only the four root files and add two research texts.
-- Bounded MATH reconfirmation and classification only; no novelty/priority, actual OOTF, normative, physical, finite-precision, implementation, measurement or qualification claim. No new source acquisition. Actual v0.7 date and tag belong only in the separately authorized release record.
+- Bounded MATH reconfirmation and classification only; no novelty/priority, actual OOTF, normative, physical, finite-precision, implementation, measurement or qualification claim. No new source acquisition. The authorized v0.7 release is recorded at [release v0.7](https://github.com/is4mu/color-processing-research/releases/tag/v0.7).
 
 ## v0.6 — 2026-12-08 — additive diagonal-response white-point adaptation MATH packet
 
