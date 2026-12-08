@@ -1,10 +1,16 @@
 # Changelog
 
-## v0.6 — proposed additive diagonal-response white-point adaptation MATH packet
+## v0.7 — proposed additive luminance-dependent RGB power scaling MATH packet
+
+- Add *Exact-real luminance-dependent RGB power scaling: domain, inversion and signed boundary limits* and its exact symbolic derivations companion. Preserve exact raw images, both reciprocal-exponent compositions, rays/ratios with admitted denominators, cone-relative black, all signed boundary regimes, arbitrary-rate origin conditions, finite cluster set, and algebraic/topological inverse distinction.
+- Retain all 42 accepted dispositions, 13 LIMIT markers and three mathematical counterexamples, ordinary correct cases, explicit absent versus assigned values and review/correction limits. Preserve all twelve v0.1–v0.6 research files byte-identically. Update only the four root files and add two research texts.
+- Bounded MATH reconfirmation and classification only; no novelty/priority, actual OOTF, normative, physical, finite-precision, implementation, measurement or qualification claim. No new source acquisition. Actual v0.7 date and tag belong only in the separately authorized release record.
+
+## v0.6 — 2026-12-08 — additive diagonal-response white-point adaptation MATH packet
 
 - Adds exact-real support-set existence, uniqueness and invertible-solution conditions, canonical admission, same-basis composition, independent scaling/normalization, middle-representative mismatch, response-basis equality and passive-coordinate covariance, with explicit degenerate and undefined cases.
 - Retains W01's two counterexample propositions, twelve exact rational/integer certificate groups and positive controls. Preserves all ten v0.1–v0.5 research files byte-identically. Updates only the four root files and adds two research texts.
-- Bounded mathematical exposition/reconfirmation only; no named CAT model, external source acquisition, novelty/priority, physical neutrality, actual implementation, measurement or qualification claim. Actual v0.6 date and tag belong only in the separately authorized release record.
+- Bounded mathematical exposition/reconfirmation only; no named CAT model, external source acquisition, novelty/priority, physical neutrality, actual implementation, measurement or qualification claim. The authorized v0.6 release is recorded at [release v0.6](https://github.com/is4mu/color-processing-research/releases/tag/v0.6).
 
 ## v0.5 — 2026-12-08 — additive gamut compression-axis MATH packet
 
