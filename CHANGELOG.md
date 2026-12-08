@@ -1,10 +1,16 @@
 # Changelog
 
-## v0.3 — additive ACES scalar tone-scale MATH packet
+## v0.4 — additive ACES scalar chroma-compression MATH packet
+
+- Add *Exact-real ACES 2 scalar chroma compression: guarded toe functions, inverse admission and conditional composition* and its exact certificate companion. Bounded exact-real guarded toe and reflected/composite mapping, branch and composition analysis; no verified ACES release-tag correspondence or complete-transform claim.
+- Extend the root index, scoped license notice and integrity manifest. Preserve all six v0.1–v0.3 research files byte-for-byte; no change to earlier mathematical findings.
+- Retain accepted ten symbolic witnesses, conditional normalization and context requirements, zero-boundary analysis, and prior AI-led scientific review with two editorial-only clarifications. No actual implementation, measurement or qualification claim. Actual v0.4 publication date and tag belong in the authorized release record.
+
+## v0.3 — 2026-12-07 — additive ACES scalar tone-scale MATH packet
 
 - Add *Exact-real ACES 2 scalar tone scale: domains, inverse admission and luminance normalization* and its exact certificate companion, bounded exact-real source-derived mathematical analysis of the scalar tone scale; no verified release-tag correspondence or whole-transform claim.
 - Extend the root index, scoped license notice and integrity manifest. Preserve all four v0.1 and v0.2 research texts byte-for-byte; no correction to their mathematical findings.
-- Retain prior AI-led scientific review and source/related-work, reproduction and rights limitations. No actual implementation, measurement or qualification claim. Actual v0.3 publication date and tag belong in the authorized release record.
+- Retain prior AI-led scientific review and source/related-work, reproduction and rights limitations. No actual implementation, measurement or qualification claim. Actual v0.3 publication date and tag are recorded in the [authorized v0.3 release record](https://github.com/is4mu/color-processing-research/releases/tag/v0.3).
 
 ## v0.2 — 2026-12-07 — additive HDR MATH packet
 
