@@ -1,10 +1,16 @@
 # Changelog
 
-## v0.5 — additive gamut compression-axis MATH packet
+## v0.6 — proposed additive diagonal-response white-point adaptation MATH packet
+
+- Adds exact-real support-set existence, uniqueness and invertible-solution conditions, canonical admission, same-basis composition, independent scaling/normalization, middle-representative mismatch, response-basis equality and passive-coordinate covariance, with explicit degenerate and undefined cases.
+- Retains W01's two counterexample propositions, twelve exact rational/integer certificate groups and positive controls. Preserves all ten v0.1–v0.5 research files byte-identically. Updates only the four root files and adds two research texts.
+- Bounded mathematical exposition/reconfirmation only; no named CAT model, external source acquisition, novelty/priority, physical neutrality, actual implementation, measurement or qualification claim. Actual v0.6 date and tag belong only in the separately authorized release record.
+
+## v0.5 — 2026-12-08 — additive gamut compression-axis MATH packet
 
 - Add *Exact-real ACES 2-family gamut compression-axis geometry and conditional inversion* and its exact certificate companion. Preserve the reviewed line map, complete image/fibers and threshold distinction between the full geometric bijection and written two-sided inverse, W01–W03 and controls, and conditional shared-core guard and composition.
 - Extend the root index, scoped license notice, changelog and exact manifest. All eight v0.1–v0.4 research files remain byte-identical; no correction to their mathematics.
-- Limit the new study to a standalone exact-real source-informed mathematical model; no actual preset/implementation, verified tag, whole-transform, normative, precision, defect, production or performance claim. AI-led research and critical review; no novelty or priority claim. Actual v0.5 publication date and tag belong in its authorized release record.
+- Limit the new study to a standalone exact-real source-informed mathematical model; no actual preset/implementation, verified tag, whole-transform, normative, precision, defect, production or performance claim. AI-led research and critical review; no novelty or priority claim. The authorized v0.5 release is recorded at [release v0.5](https://github.com/is4mu/color-processing-research/releases/tag/v0.5).
 
 ## v0.4 — 2026-12-08 — additive ACES scalar chroma-compression MATH packet
 
