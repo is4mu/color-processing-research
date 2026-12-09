@@ -1,10 +1,16 @@
 # Changelog
 
-## v0.8 — proposed additive linear conversion / RGB power-scaling order MATH packet
+## v0.9 — proposed additive alpha association / source-over order MATH packet
+
+- Add *Exact-real alpha association and source-over order* and its exact derivations. Distinguish raw canonical validity and linear-through-origin association order from affine lifted two-input source-over order; preserve zero-alpha fibers, active-weight construction, strict nonlinear toe and degeneracy criteria, and three accepted exact witnesses/four counterexamples.
+- Preserve all sixteen v0.1–v0.8 research files byte-for-byte. Update only the four root files; no correction to earlier mathematics. Preserve prior attribution, notices, release dates and applicable grants.
+- Bounded MATH reconfirmation, distinct from earlier transfer, inversion and linear-coordinate/RGB scaling studies. Novelty unestablished; no actual standard/implementation, measurement, production, performance or qualification claim. No new source acquisition. Exact proposed export review, rights confirmation and separate release approval pending. Actual v0.9 date and tag belong only in a separately authorized release record.
+
+## v0.8 — 2026-12-09 JST (2026-12-08 UTC) — additive linear conversion / RGB power-scaling order MATH packet
 
 - Add *Exact-real linear conversion and luminance-dependent RGB power scaling: operation order, admission and covector transport* and its exact derivations companion. Preserve the exhaustive signed-domain classification, source and destination restrictions, positive-base exact factors, equality on common admission versus equal partial functions, span-relative equivalence, unique covector transport and conditional neutral-axis results.
 - Retain all 46 accepted dispositions, 13 LIMIT markers, six symbolic counterexamples and ordinary positive controls; no new accepted propositions. Preserve all fourteen v0.1–v0.7 research files byte-identically. Update only the four root files and add two research texts; no correction to earlier mathematics.
-- Bounded abstract MATH reconfirmation only, distinct from v0.7 inversion and boundary analysis. No novelty, actual OOTF, normative, physical, optimizer, finite-precision, actual implementation, measurement, performance or qualification assertion. No new source acquisition. Exact export review, rights confirmation and separate release approval pending. Actual v0.8 date and tag belong only in the separately authorized release record.
+- Bounded abstract MATH reconfirmation only, distinct from v0.7 inversion and boundary analysis. No novelty, actual OOTF, normative, physical, optimizer, finite-precision, actual implementation, measurement, performance or qualification assertion. No new source acquisition. The exact packet was separately reviewed, rights-confirmed within its bounded release scope and authorized for release. See [release v0.8](https://github.com/is4mu/color-processing-research/releases/tag/v0.8).
 
 ## v0.7 — 2026-12-08 — additive luminance-dependent RGB power scaling MATH packet
 
